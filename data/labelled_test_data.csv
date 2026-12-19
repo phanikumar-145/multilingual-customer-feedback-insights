@@ -1,0 +1,37 @@
+review_id,customer_id,review_date,original_review,actual_language,actual_sentiment,actual_topic
+T001,TC001,2026-12-01,My shipping was delayed and slow,en,Negative,Delivery
+T002,TC002,2026-12-01,The courier delivery was quick and wonderful,en,Positive,Delivery
+T003,TC003,2026-12-01,Shipping is scheduled for Friday,en,Neutral,Delivery
+T004,TC004,2026-12-01,This price is too costly,en,Negative,Price
+T005,TC005,2026-12-01,A reasonable price and good discount,en,Positive,Price
+T006,TC006,2026-12-01,The cost appears on my receipt,en,Neutral,Price
+T007,TC007,2026-12-01,The item is faulty and defective,en,Negative,Quality
+T008,TC008,2026-12-01,The product has superb quality,en,Positive,Quality
+T009,TC009,2026-12-01,The item is made of metal,en,Neutral,Quality
+T010,TC010,2026-12-01,డెలివరీలో చాలా ఆలస్యం జరిగింది,te,Negative,Delivery
+T011,TC011,2026-12-01,మంచి డెలివరీ వేగంగా చేరింది,te,Positive,Delivery
+T012,TC012,2026-12-01,డెలివరీ శనివారం చేరింది,te,Neutral,Delivery
+T013,TC013,2026-12-01,ధరలు ఎక్కువ అయ్యాయి,te,Negative,Price
+T014,TC014,2026-12-01,ధర బాగుంది,te,Positive,Price
+T015,TC015,2026-12-01,ధర రసీదులో ఉంది,te,Neutral,Price
+T016,TC016,2026-12-01,వస్తువు పాడై ఉంది,te,Negative,Quality
+T017,TC017,2026-12-01,నాణ్యత మంచి గా ఉంది,te,Positive,Quality
+T018,TC018,2026-12-01,వస్తువు రంగు నీలం,te,Neutral,Quality
+T019,TC019,2026-12-01,डिलीवरी बहुत देर से पहुंची,hi,Negative,Delivery
+T020,TC020,2026-12-01,तेज डिलीवरी अच्छी लगी,hi,Positive,Delivery
+T021,TC021,2026-12-01,डिलीवरी सोमवार को पहुंची,hi,Neutral,Delivery
+T022,TC022,2026-12-01,मूल्य बहुत महंगा लगा,hi,Negative,Price
+T023,TC023,2026-12-01,कीमत अच्छी है,hi,Positive,Price
+T024,TC024,2026-12-01,मूल्य रसीद पर लिखा है,hi,Neutral,Price
+T025,TC025,2026-12-01,सामान खराब निकला,hi,Negative,Quality
+T026,TC026,2026-12-01,गुणवत्ता शानदार है,hi,Positive,Quality
+T027,TC027,2026-12-01,सामान का रंग नीला है,hi,Neutral,Quality
+T028,TC028,2026-12-01,The product is not good at all,en,Negative,Quality
+T029,TC029,2026-12-01,"Although the courier was late, delivery was excellent",en,Positive,Delivery
+T030,TC030,2026-12-01,I paid far more than I expected,en,Negative,Price
+T031,TC031,2026-12-01,It took two weeks for the parcel to reach me,en,Negative,Delivery
+T032,TC032,2026-12-01,The fabric fell apart after one wash,en,Negative,Quality
+T033,TC033,2026-12-01,मुझे इसका दाम बहुत ज्यादा लगा,hi,Negative,Price
+T034,TC034,2026-12-01,ఈ వస్తువు వాడిన వెంటనే విరిగిపోయింది,te,Negative,Quality
+T035,TC035,2026-12-01,I received the blue item today,en,Neutral,Quality
+T036,TC036,2026-12-01,पार्सल समय से पहले आ गया,hi,Positive,Delivery

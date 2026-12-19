@@ -1,0 +1,224 @@
+review_id,customer_id,review_date,original_review,actual_language,actual_sentiment,actual_topic
+R0001,C0001,2026-10-01,The delivery arrived late and the courier was slow.,en,Negative,Delivery
+R0002,C0002,2026-10-02,Fast delivery and great courier service.,en,Positive,Delivery
+R0003,C0003,2026-10-03,The delivery arrived on Tuesday.,en,Neutral,Delivery
+R0004,C0004,2026-10-04,The price is expensive and overpriced.,en,Negative,Price
+R0005,C0005,2026-10-05,The price is affordable and the discount is great.,en,Positive,Price
+R0006,C0006,2026-10-06,The price is listed on the website.,en,Neutral,Price
+R0007,C0007,2026-10-07,The product quality was bad and the item was broken.,en,Negative,Quality
+R0008,C0008,2026-10-08,The product quality is excellent and the material is good.,en,Positive,Quality
+R0009,C0009,2026-10-09,The product material is cotton.,en,Neutral,Quality
+R0010,C0010,2026-10-10,డెలివరీ చాలా ఆలస్యం అయింది.,te,Negative,Delivery
+R0011,C0011,2026-10-11,డెలివరీ వేగంగా వచ్చింది మంచి సేవ.,te,Positive,Delivery
+R0012,C0012,2026-10-12,డెలివరీ మంగళవారం వచ్చింది.,te,Neutral,Delivery
+R0013,C0013,2026-10-13,ధర చాలా ఎక్కువ ఖరీదు.,te,Negative,Price
+R0014,C0014,2026-10-14,ధర బాగుంది మంచి ధర.,te,Positive,Price
+R0015,C0015,2026-10-15,ధర వెబ్‌సైట్‌లో ఉంది.,te,Neutral,Price
+R0016,C0016,2026-10-16,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త.,te,Negative,Quality
+R0017,C0017,2026-10-17,వస్తువు నాణ్యత బాగుంది.,te,Positive,Quality
+R0018,C0018,2026-10-18,వస్తువు నాణ్యత గురించి సమాచారం ఉంది.,te,Neutral,Quality
+R0019,C0019,2026-10-19,डिलीवरी में बहुत देर हुई.,hi,Negative,Delivery
+R0020,C0020,2026-10-20,डिलीवरी तेज और अच्छी थी.,hi,Positive,Delivery
+R0021,C0021,2026-10-21,डिलीवरी मंगलवार को पहुंची.,hi,Neutral,Delivery
+R0022,C0022,2026-10-22,कीमत बहुत महंगा है.,hi,Negative,Price
+R0023,C0023,2026-10-23,कीमत अच्छी और सस्ता है.,hi,Positive,Price
+R0024,C0024,2026-10-24,कीमत वेबसाइट पर लिखी है.,hi,Neutral,Price
+R0025,C0025,2026-10-25,सामान टूटा और खराब था.,hi,Negative,Quality
+R0026,C0026,2026-10-26,सामान की गुणवत्ता अच्छी है.,hi,Positive,Quality
+R0027,C0027,2026-10-27,सामान की गुणवत्ता की जानकारी है.,hi,Neutral,Quality
+R0028,C0028,2026-10-28,The delivery arrived late and the courier was slow!,en,Negative,Delivery
+R0029,C0029,2026-10-29,Fast delivery and great courier service!,en,Positive,Delivery
+R0030,C0030,2026-10-30,The delivery arrived on Tuesday!,en,Neutral,Delivery
+R0031,C0031,2026-10-31,The price is expensive and overpriced!,en,Negative,Price
+R0032,C0032,2026-11-01,The price is affordable and the discount is great!,en,Positive,Price
+R0033,C0033,2026-11-02,The price is listed on the website!,en,Neutral,Price
+R0034,C0034,2026-11-03,The product quality was bad and the item was broken!,en,Negative,Quality
+R0035,C0035,2026-11-04,The product quality is excellent and the material is good!,en,Positive,Quality
+R0036,C0036,2026-11-05,The product material is cotton!,en,Neutral,Quality
+R0037,C0037,2026-11-06,డెలివరీ చాలా ఆలస్యం అయింది!,te,Negative,Delivery
+R0038,C0038,2026-11-07,డెలివరీ వేగంగా వచ్చింది మంచి సేవ!,te,Positive,Delivery
+R0039,C0039,2026-11-08,డెలివరీ మంగళవారం వచ్చింది!,te,Neutral,Delivery
+R0040,C0040,2026-11-09,ధర చాలా ఎక్కువ ఖరీదు!,te,Negative,Price
+R0041,C0041,2026-11-10,ధర బాగుంది మంచి ధర!,te,Positive,Price
+R0042,C0042,2026-11-11,ధర వెబ్‌సైట్‌లో ఉంది!,te,Neutral,Price
+R0043,C0043,2026-11-12,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త!,te,Negative,Quality
+R0044,C0044,2026-11-13,వస్తువు నాణ్యత బాగుంది!,te,Positive,Quality
+R0045,C0045,2026-11-14,వస్తువు నాణ్యత గురించి సమాచారం ఉంది!,te,Neutral,Quality
+R0046,C0046,2026-11-15,डिलीवरी में बहुत देर हुई!,hi,Negative,Delivery
+R0047,C0047,2026-11-16,डिलीवरी तेज और अच्छी थी!,hi,Positive,Delivery
+R0048,C0048,2026-11-17,डिलीवरी मंगलवार को पहुंची!,hi,Neutral,Delivery
+R0049,C0049,2026-11-18,कीमत बहुत महंगा है!,hi,Negative,Price
+R0050,C0050,2026-11-19,कीमत अच्छी और सस्ता है!,hi,Positive,Price
+R0051,C0051,2026-11-20,कीमत वेबसाइट पर लिखी है!,hi,Neutral,Price
+R0052,C0052,2026-11-21,सामान टूटा और खराब था!,hi,Negative,Quality
+R0053,C0053,2026-11-22,सामान की गुणवत्ता अच्छी है!,hi,Positive,Quality
+R0054,C0054,2026-11-23,सामान की गुणवत्ता की जानकारी है!,hi,Neutral,Quality
+R0055,C0055,2026-11-24,The delivery arrived late and the courier was slow — order 1054,en,Negative,Delivery
+R0056,C0056,2026-11-25,Fast delivery and great courier service — order 1055,en,Positive,Delivery
+R0057,C0057,2026-11-26,The delivery arrived on Tuesday — order 1056,en,Neutral,Delivery
+R0058,C0058,2026-11-27,The price is expensive and overpriced — order 1057,en,Negative,Price
+R0059,C0059,2026-11-28,The price is affordable and the discount is great — order 1058,en,Positive,Price
+R0060,C0060,2026-11-29,The price is listed on the website — order 1059,en,Neutral,Price
+R0061,C0061,2026-11-30,The product quality was bad and the item was broken — order 1060,en,Negative,Quality
+R0062,C0062,2026-12-01,The product quality is excellent and the material is good — order 1061,en,Positive,Quality
+R0063,C0063,2026-12-02,The product material is cotton — order 1062,en,Neutral,Quality
+R0064,C0064,2026-12-03,డెలివరీ చాలా ఆలస్యం అయింది — order 1063,te,Negative,Delivery
+R0065,C0065,2026-12-04,డెలివరీ వేగంగా వచ్చింది మంచి సేవ — order 1064,te,Positive,Delivery
+R0066,C0066,2026-12-05,డెలివరీ మంగళవారం వచ్చింది — order 1065,te,Neutral,Delivery
+R0067,C0067,2026-12-06,ధర చాలా ఎక్కువ ఖరీదు — order 1066,te,Negative,Price
+R0068,C0068,2026-12-07,ధర బాగుంది మంచి ధర — order 1067,te,Positive,Price
+R0069,C0069,2026-12-08,ధర వెబ్‌సైట్‌లో ఉంది — order 1068,te,Neutral,Price
+R0070,C0070,2026-12-09,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త — order 1069,te,Negative,Quality
+R0071,C0071,2026-10-01,వస్తువు నాణ్యత బాగుంది — order 1070,te,Positive,Quality
+R0072,C0072,2026-10-02,వస్తువు నాణ్యత గురించి సమాచారం ఉంది — order 1071,te,Neutral,Quality
+R0073,C0073,2026-10-03,डिलीवरी में बहुत देर हुई — order 1072,hi,Negative,Delivery
+R0074,C0074,2026-10-04,डिलीवरी तेज और अच्छी थी — order 1073,hi,Positive,Delivery
+R0075,C0075,2026-10-05,डिलीवरी मंगलवार को पहुंची — order 1074,hi,Neutral,Delivery
+R0076,C0076,2026-10-06,कीमत बहुत महंगा है — order 1075,hi,Negative,Price
+R0077,C0077,2026-10-07,कीमत अच्छी और सस्ता है — order 1076,hi,Positive,Price
+R0078,C0078,2026-10-08,कीमत वेबसाइट पर लिखी है — order 1077,hi,Neutral,Price
+R0079,C0079,2026-10-09,सामान टूटा और खराब था — order 1078,hi,Negative,Quality
+R0080,C0080,2026-10-10,सामान की गुणवत्ता अच्छी है — order 1079,hi,Positive,Quality
+R0081,C0081,2026-10-11,सामान की गुणवत्ता की जानकारी है — order 1080,hi,Neutral,Quality
+R0082,C0082,2026-10-12,The delivery arrived late and the courier was slow #1081,en,Negative,Delivery
+R0083,C0083,2026-10-13,Fast delivery and great courier service #1082,en,Positive,Delivery
+R0084,C0084,2026-10-14,The delivery arrived on Tuesday #1083,en,Neutral,Delivery
+R0085,C0085,2026-10-15,The price is expensive and overpriced #1084,en,Negative,Price
+R0086,C0086,2026-10-16,The price is affordable and the discount is great #1085,en,Positive,Price
+R0087,C0087,2026-10-17,The price is listed on the website #1086,en,Neutral,Price
+R0088,C0088,2026-10-18,The product quality was bad and the item was broken #1087,en,Negative,Quality
+R0089,C0089,2026-10-19,The product quality is excellent and the material is good #1088,en,Positive,Quality
+R0090,C0090,2026-10-20,The product material is cotton #1089,en,Neutral,Quality
+R0091,C0091,2026-10-21,డెలివరీ చాలా ఆలస్యం అయింది #1090,te,Negative,Delivery
+R0092,C0092,2026-10-22,డెలివరీ వేగంగా వచ్చింది మంచి సేవ #1091,te,Positive,Delivery
+R0093,C0093,2026-10-23,డెలివరీ మంగళవారం వచ్చింది #1092,te,Neutral,Delivery
+R0094,C0094,2026-10-24,ధర చాలా ఎక్కువ ఖరీదు #1093,te,Negative,Price
+R0095,C0095,2026-10-25,ధర బాగుంది మంచి ధర #1094,te,Positive,Price
+R0096,C0096,2026-10-26,ధర వెబ్‌సైట్‌లో ఉంది #1095,te,Neutral,Price
+R0097,C0097,2026-10-27,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త #1096,te,Negative,Quality
+R0098,C0098,2026-10-28,వస్తువు నాణ్యత బాగుంది #1097,te,Positive,Quality
+R0099,C0099,2026-10-29,వస్తువు నాణ్యత గురించి సమాచారం ఉంది #1098,te,Neutral,Quality
+R0100,C0100,2026-10-30,डिलीवरी में बहुत देर हुई #1099,hi,Negative,Delivery
+R0101,C0101,2026-10-31,डिलीवरी तेज और अच्छी थी #1100,hi,Positive,Delivery
+R0102,C0102,2026-11-01,डिलीवरी मंगलवार को पहुंची #1101,hi,Neutral,Delivery
+R0103,C0103,2026-11-02,कीमत बहुत महंगा है #1102,hi,Negative,Price
+R0104,C0104,2026-11-03,कीमत अच्छी और सस्ता है #1103,hi,Positive,Price
+R0105,C0105,2026-11-04,कीमत वेबसाइट पर लिखी है #1104,hi,Neutral,Price
+R0106,C0106,2026-11-05,सामान टूटा और खराब था #1105,hi,Negative,Quality
+R0107,C0107,2026-11-06,सामान की गुणवत्ता अच्छी है #1106,hi,Positive,Quality
+R0108,C0108,2026-11-07,सामान की गुणवत्ता की जानकारी है #1107,hi,Neutral,Quality
+R0109,C0109,2026-11-08,The delivery arrived late and the courier was slow (order 1108),en,Negative,Delivery
+R0110,C0110,2026-11-09,Fast delivery and great courier service (order 1109),en,Positive,Delivery
+R0111,C0111,2026-11-10,The delivery arrived on Tuesday (order 1110),en,Neutral,Delivery
+R0112,C0112,2026-11-11,The price is expensive and overpriced (order 1111),en,Negative,Price
+R0113,C0113,2026-11-12,The price is affordable and the discount is great (order 1112),en,Positive,Price
+R0114,C0114,2026-11-13,The price is listed on the website (order 1113),en,Neutral,Price
+R0115,C0115,2026-11-14,The product quality was bad and the item was broken (order 1114),en,Negative,Quality
+R0116,C0116,2026-11-15,The product quality is excellent and the material is good (order 1115),en,Positive,Quality
+R0117,C0117,2026-11-16,The product material is cotton (order 1116),en,Neutral,Quality
+R0118,C0118,2026-11-17,డెలివరీ చాలా ఆలస్యం అయింది (order 1117),te,Negative,Delivery
+R0119,C0119,2026-11-18,డెలివరీ వేగంగా వచ్చింది మంచి సేవ (order 1118),te,Positive,Delivery
+R0120,C0120,2026-11-19,డెలివరీ మంగళవారం వచ్చింది (order 1119),te,Neutral,Delivery
+R0121,C0121,2026-11-20,ధర చాలా ఎక్కువ ఖరీదు (order 1120),te,Negative,Price
+R0122,C0122,2026-11-21,ధర బాగుంది మంచి ధర (order 1121),te,Positive,Price
+R0123,C0123,2026-11-22,ధర వెబ్‌సైట్‌లో ఉంది (order 1122),te,Neutral,Price
+R0124,C0124,2026-11-23,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త (order 1123),te,Negative,Quality
+R0125,C0125,2026-11-24,వస్తువు నాణ్యత బాగుంది (order 1124),te,Positive,Quality
+R0126,C0126,2026-11-25,వస్తువు నాణ్యత గురించి సమాచారం ఉంది (order 1125),te,Neutral,Quality
+R0127,C0127,2026-11-26,डिलीवरी में बहुत देर हुई (order 1126),hi,Negative,Delivery
+R0128,C0128,2026-11-27,डिलीवरी तेज और अच्छी थी (order 1127),hi,Positive,Delivery
+R0129,C0129,2026-11-28,डिलीवरी मंगलवार को पहुंची (order 1128),hi,Neutral,Delivery
+R0130,C0130,2026-11-29,कीमत बहुत महंगा है (order 1129),hi,Negative,Price
+R0131,C0131,2026-11-30,कीमत अच्छी और सस्ता है (order 1130),hi,Positive,Price
+R0132,C0132,2026-12-01,कीमत वेबसाइट पर लिखी है (order 1131),hi,Neutral,Price
+R0133,C0133,2026-12-02,सामान टूटा और खराब था (order 1132),hi,Negative,Quality
+R0134,C0134,2026-12-03,सामान की गुणवत्ता अच्छी है (order 1133),hi,Positive,Quality
+R0135,C0135,2026-12-04,सामान की गुणवत्ता की जानकारी है (order 1134),hi,Neutral,Quality
+R0136,C0136,2026-12-05,The delivery arrived late and the courier was slow today,en,Negative,Delivery
+R0137,C0137,2026-12-06,Fast delivery and great courier service today,en,Positive,Delivery
+R0138,C0138,2026-12-07,The delivery arrived on Tuesday today,en,Neutral,Delivery
+R0139,C0139,2026-12-08,The price is expensive and overpriced today,en,Negative,Price
+R0140,C0140,2026-12-09,The price is affordable and the discount is great today,en,Positive,Price
+R0141,C0141,2026-10-01,The price is listed on the website today,en,Neutral,Price
+R0142,C0142,2026-10-02,The product quality was bad and the item was broken today,en,Negative,Quality
+R0143,C0143,2026-10-03,The product quality is excellent and the material is good today,en,Positive,Quality
+R0144,C0144,2026-10-04,The product material is cotton today,en,Neutral,Quality
+R0145,C0145,2026-10-05,డెలివరీ చాలా ఆలస్యం అయింది today,te,Negative,Delivery
+R0146,C0146,2026-10-06,డెలివరీ వేగంగా వచ్చింది మంచి సేవ today,te,Positive,Delivery
+R0147,C0147,2026-10-07,డెలివరీ మంగళవారం వచ్చింది today,te,Neutral,Delivery
+R0148,C0148,2026-10-08,ధర చాలా ఎక్కువ ఖరీదు today,te,Negative,Price
+R0149,C0149,2026-10-09,ధర బాగుంది మంచి ధర today,te,Positive,Price
+R0150,C0150,2026-10-10,ధర వెబ్‌సైట్‌లో ఉంది today,te,Neutral,Price
+R0151,C0151,2026-10-11,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త today,te,Negative,Quality
+R0152,C0152,2026-10-12,వస్తువు నాణ్యత బాగుంది today,te,Positive,Quality
+R0153,C0153,2026-10-13,వస్తువు నాణ్యత గురించి సమాచారం ఉంది today,te,Neutral,Quality
+R0154,C0154,2026-10-14,डिलीवरी में बहुत देर हुई today,hi,Negative,Delivery
+R0155,C0155,2026-10-15,डिलीवरी तेज और अच्छी थी today,hi,Positive,Delivery
+R0156,C0156,2026-10-16,डिलीवरी मंगलवार को पहुंची today,hi,Neutral,Delivery
+R0157,C0157,2026-10-17,कीमत बहुत महंगा है today,hi,Negative,Price
+R0158,C0158,2026-10-18,कीमत अच्छी और सस्ता है today,hi,Positive,Price
+R0159,C0159,2026-10-19,कीमत वेबसाइट पर लिखी है today,hi,Neutral,Price
+R0160,C0160,2026-10-20,सामान टूटा और खराब था today,hi,Negative,Quality
+R0161,C0161,2026-10-21,सामान की गुणवत्ता अच्छी है today,hi,Positive,Quality
+R0162,C0162,2026-10-22,सामान की गुणवत्ता की जानकारी है today,hi,Neutral,Quality
+R0163,C0163,2026-10-23,The delivery arrived late and the courier was slow this time,en,Negative,Delivery
+R0164,C0164,2026-10-24,Fast delivery and great courier service this time,en,Positive,Delivery
+R0165,C0165,2026-10-25,The delivery arrived on Tuesday this time,en,Neutral,Delivery
+R0166,C0166,2026-10-26,The price is expensive and overpriced this time,en,Negative,Price
+R0167,C0167,2026-10-27,The price is affordable and the discount is great this time,en,Positive,Price
+R0168,C0168,2026-10-28,The price is listed on the website this time,en,Neutral,Price
+R0169,C0169,2026-10-29,The product quality was bad and the item was broken this time,en,Negative,Quality
+R0170,C0170,2026-10-30,The product quality is excellent and the material is good this time,en,Positive,Quality
+R0171,C0171,2026-10-31,The product material is cotton this time,en,Neutral,Quality
+R0172,C0172,2026-11-01,డెలివరీ చాలా ఆలస్యం అయింది this time,te,Negative,Delivery
+R0173,C0173,2026-11-02,డెలివరీ వేగంగా వచ్చింది మంచి సేవ this time,te,Positive,Delivery
+R0174,C0174,2026-11-03,డెలివరీ మంగళవారం వచ్చింది this time,te,Neutral,Delivery
+R0175,C0175,2026-11-04,ధర చాలా ఎక్కువ ఖరీదు this time,te,Negative,Price
+R0176,C0176,2026-11-05,ధర బాగుంది మంచి ధర this time,te,Positive,Price
+R0177,C0177,2026-11-06,ధర వెబ్‌సైట్‌లో ఉంది this time,te,Neutral,Price
+R0178,C0178,2026-11-07,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త this time,te,Negative,Quality
+R0179,C0179,2026-11-08,వస్తువు నాణ్యత బాగుంది this time,te,Positive,Quality
+R0180,C0180,2026-11-09,వస్తువు నాణ్యత గురించి సమాచారం ఉంది this time,te,Neutral,Quality
+R0181,C0181,2026-11-10,डिलीवरी में बहुत देर हुई this time,hi,Negative,Delivery
+R0182,C0182,2026-11-11,डिलीवरी तेज और अच्छी थी this time,hi,Positive,Delivery
+R0183,C0183,2026-11-12,डिलीवरी मंगलवार को पहुंची this time,hi,Neutral,Delivery
+R0184,C0184,2026-11-13,कीमत बहुत महंगा है this time,hi,Negative,Price
+R0185,C0185,2026-11-14,कीमत अच्छी और सस्ता है this time,hi,Positive,Price
+R0186,C0186,2026-11-15,कीमत वेबसाइट पर लिखी है this time,hi,Neutral,Price
+R0187,C0187,2026-11-16,सामान टूटा और खराब था this time,hi,Negative,Quality
+R0188,C0188,2026-11-17,सामान की गुणवत्ता अच्छी है this time,hi,Positive,Quality
+R0189,C0189,2026-11-18,सामान की गुणवत्ता की जानकारी है this time,hi,Neutral,Quality
+R0190,C0190,2026-11-19,The delivery arrived late and the courier was slow for me,en,Negative,Delivery
+R0191,C0191,2026-11-20,Fast delivery and great courier service for me,en,Positive,Delivery
+R0192,C0192,2026-11-21,The delivery arrived on Tuesday for me,en,Neutral,Delivery
+R0193,C0193,2026-11-22,The price is expensive and overpriced for me,en,Negative,Price
+R0194,C0194,2026-11-23,The price is affordable and the discount is great for me,en,Positive,Price
+R0195,C0195,2026-11-24,The price is listed on the website for me,en,Neutral,Price
+R0196,C0196,2026-11-25,The product quality was bad and the item was broken for me,en,Negative,Quality
+R0197,C0197,2026-11-26,The product quality is excellent and the material is good for me,en,Positive,Quality
+R0198,C0198,2026-11-27,The product material is cotton for me,en,Neutral,Quality
+R0199,C0199,2026-11-28,డెలివరీ చాలా ఆలస్యం అయింది for me,te,Negative,Delivery
+R0200,C0200,2026-11-29,డెలివరీ వేగంగా వచ్చింది మంచి సేవ for me,te,Positive,Delivery
+R0201,C0201,2026-11-30,డెలివరీ మంగళవారం వచ్చింది for me,te,Neutral,Delivery
+R0202,C0202,2026-12-01,ధర చాలా ఎక్కువ ఖరీదు for me,te,Negative,Price
+R0203,C0203,2026-12-02,ధర బాగుంది మంచి ధర for me,te,Positive,Price
+R0204,C0204,2026-12-03,ధర వెబ్‌సైట్‌లో ఉంది for me,te,Neutral,Price
+R0205,C0205,2026-12-04,వస్తువు పాడై వచ్చింది నాణ్యత చెత్త for me,te,Negative,Quality
+R0206,C0206,2026-12-05,వస్తువు నాణ్యత బాగుంది for me,te,Positive,Quality
+R0207,C0207,2026-12-06,వస్తువు నాణ్యత గురించి సమాచారం ఉంది for me,te,Neutral,Quality
+R0208,C0208,2026-12-07,डिलीवरी में बहुत देर हुई for me,hi,Negative,Delivery
+R0209,C0209,2026-12-08,डिलीवरी तेज और अच्छी थी for me,hi,Positive,Delivery
+R0210,C0210,2026-12-09,डिलीवरी मंगलवार को पहुंची for me,hi,Neutral,Delivery
+R0211,C0211,2026-10-01,कीमत बहुत महंगा है for me,hi,Negative,Price
+R0212,C0212,2026-10-02,कीमत अच्छी और सस्ता है for me,hi,Positive,Price
+R0213,C0213,2026-10-03,कीमत वेबसाइट पर लिखी है for me,hi,Neutral,Price
+R0214,C0214,2026-10-04,सामान टूटा और खराब था for me,hi,Negative,Quality
+R0215,C0215,2026-10-05,सामान की गुणवत्ता अच्छी है for me,hi,Positive,Quality
+R0216,C0216,2026-10-06,सामान की गुणवत्ता की जानकारी है for me,hi,Neutral,Quality
+R0217,C0217,bad-date,The delivery arrived late and the courier was slow with bad date,en,Negative,Delivery
+R0218,C0218,2026-11-01,The delivery arrived late and the courier was slow.,en,Negative,Delivery
+R0219,C0219,2026-11-01,,,,
+R0220,C0220,2026-11-01,   ,,,
+R0221,C0221,2026-11-02,డెలివరీ late and slow,te,Negative,Delivery
+R0222,C0222,2026-11-02,delivry was so lte,en,Negative,Delivery
+R0223,C0223,2026-11-02,👍,,Positive,Unknown
